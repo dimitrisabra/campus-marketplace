@@ -1,0 +1,8 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.CampusMarketplace" parent="Theme.Material3.DayNight.NoActionBar">
+    </style>
+
+    <style name="Theme.CampusMarketplace" parent="Base.Theme.CampusMarketplace">
+
+    </style>
+</resources>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.CampusMarketplace" parent="Base.Theme.CampusMarketplace">
+        <!-- This makes the icon smaller and centered during launch on Android 12+ -->
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/ic_launcher_foreground_padded</item>
+        <!-- This matches the background exactly so there is no visible circle border -->
+        <item name="android:windowSplashScreenBackground">@color/ic_launcher_background</item>
+    </style>
+</resources>
